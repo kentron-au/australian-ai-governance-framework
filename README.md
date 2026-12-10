@@ -98,7 +98,7 @@ The document arrives in the structuredContent field `framework_markdown`, and in
 
 | | Free preview | Full framework |
 |---|---|---|
-| Price | Nothing | **$88 AUD including GST**, one-time |
+| Price | Nothing | **$199 AUD including GST**, one-time |
 | Legislative mapping — *Applies*, and *Applicability turns on your own status* | Complete, for the profile supplied | Complete, for the profile supplied |
 | Legislative mapping — *May apply depending on facts you hold* | Part | Complete |
 | Practice 1 — Accountability (Decide who is accountable) | Included | Included |
